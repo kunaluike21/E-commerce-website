@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ===== BOXICONS ===== -->
+  <link href="https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css" rel="stylesheet" />
+
+  <!-- ===== CSS ===== -->
+  <link rel="stylesheet" href="assets/css/styles.css" />
+
+  <title>Responsive E-Commerce Website</title>
+</head>
+<body>
+  <!--===== HEADER =====-->
+  <header class="l-header" id="header">
+    <nav class="nav bd-container">
+      <a href="#" class="nav__logo">ShopZone</a>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#home" class="nav__link active-link">Home</a></li>
+          <li class="nav__item"><a href="#collection" class="nav__link">Collection</a></li>
+          <li class="nav__item"><a href="#featured" class="nav__link">Featured</a></li>
+          <li class="nav__item"><a href="#new" class="nav__link">New</a></li>
+          <li class="nav__item"><a href="#subscribe" class="nav__link">Subscribe</a></li>
+        </ul>
+      </div>
+
+      <div class="nav__toggle" id="nav-toggle">
+        <i class="bx bx-menu"></i>
+      </div>
+    </nav>
+  </header>
+
+  <!--===== MAIN =====-->
+  <main class="l-main">
+    <!--===== HOME =====-->
+    <section class="home" id="home">
+      <div class="home__container bd-container bd-grid">
+        <div class="home__data">
+          <h1 class="home__title">Discover Your Style</h1>
+          <p class="home__description">Trendy collections at unbeatable prices.</p>
+          <a href="#collection" class="button">Shop Now</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1521334884684-d80222895322" alt="Home Image" class="home__img" />
+      </div>
+    </section>
+
+    <!--===== COLLECTION =====-->
+    <section class="collection section" id="collection">
+      <h2 class="section-title">Collections</h2>
+      <div class="collection__container bd-grid">
+        <div class="collection__card">
+          <img src="https://images.unsplash.com/photo-1521334884684-d80222895322" alt="Men Collection" class="collection__img" />
+          <h3 class="collection__title">Men's Fashion</h3>
+        </div>
+
+        <div class="collection__card">
+          <img src="https://images.unsplash.com/photo-1520974722073-b7f7c5d1eacc" alt="Women Collection" class="collection__img" />
+          <h3 class="collection__title">Women's Fashion</h3>
+        </div>
+
+        <div class="collection__card">
+          <img src="https://images.unsplash.com/photo-1599944665830-cf6b4f69d1b2" alt="Accessories" class="collection__img" />
+          <h3 class="collection__title">Accessories</h3>
+        </div>
+      </div>
+    </section>
+
+    <!--===== FEATURED PRODUCTS =====-->
+    <section class="featured section" id="featured">
+      <h2 class="section-title">Featured Products</h2>
+      <div class="featured__container bd-grid">
+        <div class="product">
+          <img src="https://images.unsplash.com/photo-1580894894512-1a4b0e90f3e0" alt="Sneakers" class="product__img" />
+          <h3 class="product__title">Running Sneakers</h3>
+          <span class="product__price">$49.99</span>
+          <a href="#" class="button">Add to Cart</a>
+        </div>
+
+        <div class="product">
+          <img src="https://images.unsplash.com/photo-1584954308498-efc74a47d490" alt="Smart Watch" class="product__img" />
+          <h3 class="product__title">Smart Watch</h3>
+          <span class="product__price">$79.99</span>
+          <a href="#" class="button">Add to Cart</a>
+        </div>
+
+        <div class="product">
+          <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f" alt="Headphones" class="product__img" />
+          <h3 class="product__title">Wireless Headphones</h3>
+          <span class="product__price">$59.99</span>
+          <a href="#" class="button">Add to Cart</a>
+        </div>
+      </div>
+    </section>
+
+    <!--===== OFFER =====-->
+    <section class="offer section">
+      <div class="offer__container bd-container bd-grid">
+        <div class="offer__data">
+          <h2 class="offer__title">Special Offer</h2>
+          <p class="offer__description">Get 30% off on all products this weekend only!</p>
+          <a href="#featured" class="button">Shop Offer</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f" alt="Offer Image" class="offer__img" />
+      </div>
+    </section>
+
+    <!--===== NEW ARRIVALS =====-->
+    <section class="featured section" id="new">
+      <h2 class="section-title">New Arrivals</h2>
+      <div class="featured__container bd-grid">
+        <div class="product">
+          <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f" alt="Jacket" class="product__img" />
+          <h3 class="product__title">Winter Jacket</h3>
+          <span class="product__price">$89.99</span>
+          <a href="#" class="button">Add to Cart</a>
+        </div>
+
+        <div class="product">
+          <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f" alt="Shoes" class="product__img" />
+          <h3 class="product__title">Casual Shoes</h3>
+          <span class="product__price">$45.00</span>
+          <a href="#" class="button">Add to Cart</a>
+        </div>
+
+        <div class="product">
+          <img src="https://images.unsplash.com/photo-1584954308498-efc74a47d490" alt="Bag" class="product__img" />
+          <h3 class="product__title">Leather Bag</h3>
+          <span class="product__price">$65.00</span>
+          <a href="#" class="button">Add to Cart</a>
+        </div>
+      </div>
+    </section>
+
+    <!--===== NEWSLETTER =====-->
+    <section class="newsletter section" id="subscribe">
+      <div class="newsletter__container bd-container bd-grid">
+        <div class="newsletter__data">
+          <h2 class="section-title">Subscribe for Updates</h2>
+          <p class="newsletter__description">Join our newsletter and get the latest deals and discounts.</p>
+          <form action="" class="newsletter__form">
+            <input type="email" placeholder="Enter your email" class="newsletter__input" />
+            <button class="button">Subscribe</button>
+          </form>
+        </div>
+        <img src="https://images.unsplash.com/photo-1506765515384-028b60a970df" alt="Newsletter Image" class="newsletter__img" />
+      </div>
+    </section>
+
+    <!--===== SPONSORS =====-->
+    <section class="sponsors section">
+      <div class="sponsors__container bd-container bd-grid">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Logo_NIKE.svg" alt="Nike Logo" class="sponsor__img" />
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Adidas_logo.svg" alt="Adidas Logo" class="sponsor__img" />
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Puma_AG.svg" alt="Puma Logo" class="sponsor__img" />
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/02/Under_armour_logo.svg" alt="Under Armour Logo" class="sponsor__img" />
+      </div>
+    </section>
+  </main>
+
+  <!--===== FOOTER =====-->
+  <footer class="footer section">
+    <div class="footer__container bd-container bd-grid">
+      <div class="footer__content">
+        <h3 class="footer__title">About</h3>
+        <ul>
+          <li><a href="#" class="footer__link">About Us</a></li>
+          <li><a href="#" class="footer__link">Contact</a></li>
+          <li><a href="#" class="footer__link">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__content">
+        <h3 class="footer__title">Follow Us</h3>
+        <div class="footer__social">
+          <a href="#" class="footer__social-icon"><i class='bx bxl-facebook'></i></a>
+          <a href="#" class="footer__social-icon"><i class='bx bxl-instagram'></i></a>
+          <a href="#" class="footer__social-icon"><i class='bx bxl-twitter'></i></a>
+        </div>
+      </div>
+    </div>
+    <p class="footer__copy">&#169; 2025 ShopZone. All rights reserved.</p>
+  </footer>
+
+  <!--===== SCROLL REVEAL =====-->
+  <script src="https://unpkg.com/scrollreveal"></script>
+
+  <!--===== MAIN JS =====-->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
