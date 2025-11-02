@@ -1,0 +1,290 @@
+/*===== GOOGLE FONTS =====*/
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap");
+
+/*=============================================
+=            VARIABLES (Root)                 =
+=============================================*/
+:root {
+  /* Header */
+  --header-height: 3rem;
+
+  /* Font weights */
+  --font-semi: 600;
+  --font-bold: 700;
+
+  /* Colors */
+  --primary-color: #E55947;
+  --primary-color-alt: #D2321E;
+  --white-color: #FAFAFF;
+  --dark-color: #101010;
+  --dark-color-light: #606060;
+  --gray-color: #F0F1F3;
+
+  /* Font family and sizes */
+  --body-font: 'Open Sans', sans-serif;
+  --big-font-size: 3rem;
+  --h1-font-size: 1.5rem;
+  --h2-font-size: 1.25rem;
+  --normal-font-size: 0.938rem;
+  --small-font-size: 0.75rem;
+
+  /* Margins (spacing) */
+  --mb-1: 0.5rem;
+  --mb-2: 1rem;
+  --mb-3: 1.5rem;
+  --mb-4: 2rem;
+
+  /* Z-index */
+  --z-tooltip: 10;
+  --z-fixed: 100;
+}
+
+/* Responsive typography */
+@media screen and (min-width: 1024px) {
+  :root {
+    --big-font-size: 6rem;
+    --h1-font-size: 2.25rem;
+    --h2-font-size: 1.5rem;
+    --normal-font-size: 1rem;
+    --small-font-size: 0.813rem;
+  }
+}
+
+/*=============================================
+=            BASE STYLES                      =
+=============================================*/
+*,
+::before,
+::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: var(--header-height) 0 0 0;
+  font-family: var(--body-font);
+  font-size: var(--normal-font-size);
+  color: var(--dark-color);
+  line-height: 1.6;
+  background-color: var(--white-color);
+}
+
+h1, h2, p {
+  margin: 0;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: var(--dark-color);
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: var(--primary-color);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/*=============================================
+=            LAYOUT                           =
+=============================================*/
+.container {
+  max-width: 1024px;
+  margin-left: var(--mb-2);
+  margin-right: var(--mb-2);
+}
+
+.section {
+  padding: 4rem 0 2rem;
+}
+
+.section__title {
+  font-size: var(--h1-font-size);
+  color: var(--dark-color);
+  text-align: center;
+  margin-bottom: var(--mb-4);
+}
+
+/*=============================================
+=            HEADER & NAV                     =
+=============================================*/
+.l-header {
+  width: 100%;
+  background-color: var(--white-color);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: var(--z-fixed);
+}
+
+.nav {
+  height: var(--header-height);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav__logo {
+  font-weight: var(--font-bold);
+  color: var(--dark-color);
+  font-size: 1.2rem;
+}
+
+.nav__list {
+  display: flex;
+  gap: var(--mb-3);
+}
+
+.nav__link {
+  font-weight: var(--font-semi);
+  transition: 0.3s;
+}
+
+.nav__link:hover,
+.active-link {
+  color: var(--primary-color);
+}
+
+.nav__btns {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Menu icon for mobile */
+#menu-toggle {
+  font-size: 1.5rem;
+  cursor: pointer;
+  display: none;
+}
+
+/*=============================================
+=            HOME SECTION                     =
+=============================================*/
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  background-color: var(--gray-color);
+  padding: 6rem 1rem;
+}
+
+.home__data {
+  flex: 1 1 50%;
+}
+
+.home__title {
+  font-size: var(--big-font-size);
+  color: var(--dark-color);
+  margin-bottom: var(--mb-2);
+}
+
+.home__description {
+  font-size: var(--normal-font-size);
+  color: var(--dark-color-light);
+  margin-bottom: var(--mb-3);
+}
+
+.home__img {
+  flex: 1 1 40%;
+  max-width: 400px;
+}
+
+/*=============================================
+=            BUTTONS                          =
+=============================================*/
+.button {
+  display: inline-block;
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: var(--font-semi);
+  transition: background 0.3s;
+}
+
+.button:hover {
+  background-color: var(--primary-color-alt);
+}
+
+/*=============================================
+=            FOOTER                           =
+=============================================*/
+.footer {
+  background-color: var(--dark-color);
+  color: var(--white-color);
+  padding: 2rem 0;
+  text-align: center;
+}
+
+.footer__social {
+  margin-top: var(--mb-2);
+}
+
+.footer__social-link {
+  color: var(--white-color);
+  font-size: 1.5rem;
+  margin: 0 0.5rem;
+  transition: color 0.3s;
+}
+
+.footer__social-link:hover {
+  color: var(--primary-color);
+}
+
+.footer__copy {
+  margin-top: var(--mb-2);
+  font-size: var(--small-font-size);
+  color: var(--gray-color);
+}
+
+/*=============================================
+=            MEDIA QUERIES                    =
+=============================================*/
+@media screen and (max-width: 768px) {
+  .nav__list {
+    position: fixed;
+    top: var(--header-height);
+    right: -100%;
+    width: 60%;
+    height: 100vh;
+    background-color: var(--white-color);
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    transition: 0.4s;
+    padding-top: 3rem;
+  }
+
+  .nav__list.show-menu {
+    right: 0;
+  }
+
+  #menu-toggle {
+    display: block;
+  }
+
+  .home {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .home__img {
+    margin-top: var(--mb-3);
+  }
+}
